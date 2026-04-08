@@ -1,0 +1,30 @@
+{
+  "source": "C:\\Users\\zuazo\\Desktop\\PFI-repo\\OD-WeaponDetection\\Weapons and similar handled objects\\Sohas_weapon-Detection-YOLOv5\\obj_train_data",
+  "destination": "C:\\Users\\zuazo\\Desktop\\PFI-repo\\weapon-detector\\data\\sohas_2cls",
+  "splits": [
+    {
+      "split": "train",
+      "images_total": 5002,
+      "images_with_weapon": 3250,
+      "images_negative": 1752,
+      "boxes_kept_total": 3250,
+      "boxes_dropped_total": 1752,
+      "boxes_per_class": {
+        "pistol": 1425,
+        "knife": 1825
+      }
+    },
+    {
+      "split": "test",
+      "images_total": 857,
+      "images_with_weapon": 537,
+      "images_negative": 320,
+      "boxes_kept_total": 537,
+      "boxes_dropped_total": 320,
+      "boxes_per_class": {
+        "pistol": 85,
+        "knife": 452
+      }
+    }
+  ]
+}
